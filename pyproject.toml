@@ -1,0 +1,17 @@
+[project]
+name = "scb-tx-tracker-workers"
+version = "0.1.0"
+description = "Cloudflare Workers target for the SCB Connect transaction tracker"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.115,<1",
+]
+
+[dependency-groups]
+dev = [
+    "workers-py",
+    "workers-runtime-sdk",
+]
+
+[tool.uv]
+package = false

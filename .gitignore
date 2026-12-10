@@ -1,0 +1,36 @@
+# Secrets — ห้ามเด็ดขาด
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.wrangler/
+*.key
+*.pem
+macrodroid*.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+dist/
+.next/
+
+# Data & logs
+*.log
+*.db
+*.sqlite
+raw_dumps/
+samples_real/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

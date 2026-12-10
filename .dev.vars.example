@@ -1,0 +1,5 @@
+SUPABASE_URL=https://your-project.supabase.co
+SUPABASE_KEY=your-server-side-supabase-key
+WEBHOOK_SECRET=replace-with-a-random-secret
+DASHBOARD_USERNAME=replace-with-dashboard-username
+DASHBOARD_PASSWORD=replace-with-a-strong-random-password
